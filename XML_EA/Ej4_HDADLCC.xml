@@ -1,0 +1,8 @@
+<factura>
+    <fecha>15/05/2024</fecha>
+    <cliente>
+        <nombre>Hector De La Cruz</nombre>
+        <id>CLT-016</id>
+    </cliente>
+    <total>1250.00</total>
+</factura>

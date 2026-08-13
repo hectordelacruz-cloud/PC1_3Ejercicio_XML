@@ -1,0 +1,10 @@
+<documento>
+    <encabezado>Guia de instalación</encabezado>
+    <parrafo>Este es un párrafo de ejemplo
+        que esplica un paso del proceso</parrafo>
+    <lista numerada="si">
+        <item>paso 1: Conectar el equipo.</item>
+        <item>paso 2: Configurar la red.</item>
+        <item>paso 3: Verificar la conexion.</item>
+    </lista>
+</documento>

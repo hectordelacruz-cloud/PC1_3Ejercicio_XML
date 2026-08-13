@@ -1,0 +1,6 @@
+<categoria nombre="Tecnologia">
+    <libro titulo="Learning Amazon Web Services"
+            autor="Hector De La Cruz">
+        <precio>20 USD</precio>
+        </libro>
+</categoria>

@@ -1,0 +1,7 @@
+<libro> <!-- Elemento Raiz-->
+    <titulo>Introducion a Amazon web Services</titulo>
+                    <!-- Contenido-->
+    <autor>Mark Wilkins</autor>
+           <!-- Elementos hijos-->
+</libro>
+<!-- Elemento Raiz-->

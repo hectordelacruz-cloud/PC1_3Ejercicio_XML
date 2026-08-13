@@ -1,0 +1,14 @@
+<productos>
+    <producto>
+        <id>16</id>
+        <marca>Nike</marca>
+        <categoria>camisetas</categoria>
+        <precio>199.00</precio>
+    </producto>
+    <producto>
+        <id>16</id>
+        <marca>adidas</marca>
+        <categoria>Sudadera</categoria>
+        <precio>299.00</precio>
+    </producto>
+</productos>
